@@ -2,7 +2,7 @@
 
 int main()
 {
-  int x = 5;
+  int x = 6;
 
   std::cout << "This week I worked " << x << " hours on the ccpathways project.\n";
 
